@@ -17,6 +17,7 @@ This home page serves as a reference to all other content related to pLam langua
 - [pLam](#plam)
   - [Syntax and semantics](#synsem)
   - [Libraries](#libs)
+  - [Examples](#exa)
 
 ---
 <a name="λ"/>
@@ -67,3 +68,7 @@ This home page serves as a reference to all other content related to pLam langua
 <a name="libs"/>
 
 ## Libraries
+
+<a name="exa"/>
+
+## Examples
