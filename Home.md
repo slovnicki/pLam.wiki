@@ -5,17 +5,4 @@ This home page serves as a reference to all other content related to pLam langua
 <a name="table-of-contents"/>
 
 #### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
 
-...snip...    
-dasdas ada s as das da sda sdasd asd  
-dasdas ada s as das da sda sdasd asd  
-dasdas ada s as das da sda sdasd asd  
-dasdas ada s as das da sda sdasd asd  
-dasdas ada s as das da sda sdasd asd  
-dasdas ada s as das da sda sdasd asd  
-dasdas ada s as das da sda sdasd asd  
-dasdas ada s as das da sda sdasd asd  
-<a name="headers"/>
-## Headers  [(back to top)](#table-od-contents)
