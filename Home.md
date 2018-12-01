@@ -40,6 +40,7 @@ This home page serves as a reference to all other content related to pLam langua
 <a name="comp"/>
 
 # Computability
+[(go to detailed wiki)](https://github.com/sandrolovnicki/pLam/wiki/computability)
 
 <a name="prf"/>
 
@@ -55,6 +56,7 @@ This home page serves as a reference to all other content related to pLam langua
 
 ---
 <a name="plam"/>
+[(go to detailed wiki)](https://github.com/sandrolovnicki/pLam/wiki/pLam)
 
 # pLam
 
