@@ -56,9 +56,9 @@ This home page serves as a reference to all other content related to pLam langua
 
 ---
 <a name="plam"/>
-[(go to detailed wiki)](https://github.com/sandrolovnicki/pLam/wiki/pLam)
 
 # pLam
+[(go to detailed wiki)](https://github.com/sandrolovnicki/pLam/wiki/pLam)
 
 <a name="synsem"/>
 
