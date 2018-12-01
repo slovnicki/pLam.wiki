@@ -22,6 +22,7 @@ This home page serves as a reference to all other content related to pLam langua
 <a name="λ"/>
 
 # λ-calculus
+[(go to detailed wiki)](https://github.com/sandrolovnicki/pLam/wiki/%CE%BB-calculus)
 
 <a name="λ-lang"/>
 
