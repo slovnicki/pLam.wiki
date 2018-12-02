@@ -80,14 +80,14 @@ This home page serves as a reference to all other content related to pLam langua
 ### pLam commands
 A block of code in pLam is a line, and possible lines (commands) are the following:
 
-#### Definition
+#### Define
 
 - syntax: `<string> = <λ-expression>`
 - semantics: let the `<string>` be a name for `<λ-expression>`.
 - examples: `T = \x y. x`, `myexpression = T (T (\x. x) T) T`
 - restriction: `<string>` needs to be of length>1 or starting with uppercase letter
 
-#### Evaluation
+#### Evaluate
 
 - syntax: `<λ-expression>` or `:d <λ-expression>`
 - semantics: reduce the `<λ-expression>` to β-normal form. If `:d` is put in front of expression, all the reduction steps will be shown (manually or automatic, depends on what one chooses when asked)
@@ -95,6 +95,32 @@ A block of code in pLam is a line, and possible lines (commands) are the followi
 - restriction: none
 
 #### Import
+
+- syntax: `:import <string>`
+- semantics: put all the expressions defined in the file `import/<string>.plam` into the list of environment variables.
+- example: `:import std`
+- restriction: `<string>.plam` has to be inside `import/` directory within the pLam project directory
+
+#### Comment
+
+- syntax: `--<string>`
+- semantics: a comment line
+- example: `-- this is a comment`
+- restriction: none
+
+#### Run
+
+- syntax: `:run <string>`
+- semantics: runs a `.plam` file with relative path `<string>.plam`
+- example: `:run <relative-path-to-plam>/examples/2.5.2`
+- restrictions: `~` for home does not work
+
+#### Print
+
+- syntax: `:print <string>`
+- semantics: prints `<string>` to a new line. It mostly makes sense to use it in .plam programs to be executed, not in interactive mode where a comment should do the job better.
+- example: `:print this is a message`
+- restrictions: none
 
 <a name="libs"/>
 
