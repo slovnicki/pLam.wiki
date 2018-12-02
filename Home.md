@@ -61,9 +61,40 @@ This home page serves as a reference to all other content related to pLam langua
 # pLam
 [(go to detailed wiki)](https://github.com/sandrolovnicki/pLam/wiki/pLam)
 
+
 <a name="synsem"/>
 
 ## Syntax and semantics
+
+### λ-expressions
+
+#### Variable
+λ-variable is required to be lowercase and a single letter. For example, `x` is a good λ-variable for pLam and `X`, `var`,... are not. There are also environment variables (names for defined λ-expressions) which are every string that is not parsed as λ-variable, λ-abstraction or λ-application.
+
+#### Abstraction
+λ-abstraction is written the same as in the language of pure (untyped) λ-calculus, except that pLam treats a symbol `\` as `λ` and it is required to write a space after `.`. For example, `λx.λy.x` would be written `\x. \y. x` in pLam. One can also write λ-abstraction in the curried form: `\xy. x` or `\x y. x`.
+
+#### Application
+λ-application is written like 2 λ-expressions separated by a space, for example `(\x. x) (\xy.x)` or `(\x. x) MyExpression` or `myexp1 myexp2`. Brackets `(` and `)` are used as usual and are not required to be written; the association is to the left, so `M N P` is parsed as `(M N) P` and one needs to specify with brackets if the intended expression should be `M (N P)`.
+
+### pLam commands
+A block of code in pLam is a line, and possible lines (commands) are the following:
+
+#### Definition
+
+- syntax: `<string> = <λ-expression>`
+- semantics: let the `<string>` be a name for `<λ-expression>`.
+- examples: `T = \x y. x`, `myexpression = T (T (\x. x) T) T`
+- restriction: `<string>` needs to be of length>1 or starting with uppercase letter
+
+#### Evaluation
+
+- syntax: `<λ-expression>` or `:d <λ-expression>`
+- semantics: reduce the `<λ-expression>` to β-normal form. If `:d` is put in front of expression, all the reduction steps will be shown (manually or automatic, depends on what one chooses when asked)
+- example: `\x y. x`, `:d T (T (\x. x) T) T`
+- restriction: none
+
+#### Import
 
 <a name="libs"/>
 
